@@ -63,4 +63,3 @@ Data type: `String`
 the desired ip adddress to listen on
 
 Default value: `$facts['networking']['ip']`
-
